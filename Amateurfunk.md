@@ -1,0 +1,14 @@
+Welcome to the amaterfunk wiki!
+
+## SDR
+* HackRF
+
+## Antennen
+* [QFH Antenne](qfh_antenne) https://github.com/LongHairedHacker/3dp-qfh
+
+## Betriebsarten
+* Winlink
+* 
+
+## Hardware
+* Baofeng UV-5
