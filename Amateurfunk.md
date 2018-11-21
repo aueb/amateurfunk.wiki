@@ -11,6 +11,7 @@ Welcome to the amateurfunk wiki!
 ## Betriebsarten
 * [Winlink](winlink)
 * [APRS](APRS)
+* WSPR
 
 ## Hardware
 * Baofeng UV-5
