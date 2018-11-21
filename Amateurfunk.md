@@ -1,7 +1,9 @@
-Welcome to the amaterfunk wiki!
+Welcome to the amateurfunk wiki!
 
 ## SDR
 * HackRF
+* PlutoSDR
+* RTL-SDR
 
 ## Antennen
 * [QFH Antenne](qfh_antenne) https://github.com/LongHairedHacker/3dp-qfh
