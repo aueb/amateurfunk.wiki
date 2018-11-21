@@ -1,1 +1,1 @@
-Welcome to the amaterfunk wiki!
+Welcome to the amateurfunk wiki!
