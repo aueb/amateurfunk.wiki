@@ -7,8 +7,8 @@ Welcome to the amaterfunk wiki!
 * [QFH Antenne](qfh_antenne) https://github.com/LongHairedHacker/3dp-qfh
 
 ## Betriebsarten
-* Winlink
-* 
+* [Winlink](winlink)
+* [APRS](APRS)
 
 ## Hardware
 * Baofeng UV-5
