@@ -16,3 +16,6 @@ Welcome to the amateurfunk wiki!
 ## Hardware
 * Baofeng UV-5
 * [MicroModem](MicroModem)
+
+## Links
+* https://www.sigidwiki.com/wiki/Category:Digital
