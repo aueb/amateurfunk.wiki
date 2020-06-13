@@ -12,10 +12,12 @@ Welcome to the amateurfunk wiki!
 * [Winlink](winlink)
 * [APRS](APRS)
 * WSPR
+* [PacketRadio](PacketRadio)
 
 ## Hardware
 * Baofeng UV-5
 * [MicroModem](MicroModem)
+* [TNC/Funkmodem](TncFunkmodem)
 
 ## Links
 * https://www.sigidwiki.com/wiki/Category:Digital
